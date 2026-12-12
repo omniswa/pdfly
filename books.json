@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "version": 1,
+    "date": "2026-03-03",
+    "author": "Mira Okafor",
+    "title": "The Lantern Keeper",
+    "cover": "covers/sample-cover-1.webp",
+    "file": "books/sample-book-1.txt"
+  },
+  {
+    "id": 2,
+    "version": 1,
+    "date": "2026-03-18",
+    "author": "Elias Verne",
+    "title": "Notes from a Quiet Harbor",
+    "cover": "covers/sample-cover-2.webp",
+    "file": "books/sample-book-2.txt"
+  },
+  {
+    "id": 3,
+    "version": 1,
+    "date": "2026-04-02",
+    "author": "Priya Nandakumar",
+    "title": "A Field Guide to Small Wonders",
+    "cover": "covers/sample-cover-3.webp",
+    "file": "books/sample-book-3.txt"
+  },
+  {
+    "id": 4,
+    "version": 1,
+    "date": "2026-04-21",
+    "author": "Tomas Reyes",
+    "title": "The Clockmaker's Daughter",
+    "cover": "covers/sample-cover-4.webp",
+    "file": "books/sample-book-4.txt"
+  },
+  {
+    "id": 5,
+    "version": 1,
+    "date": "2026-05-05",
+    "author": "Anonymous",
+    "title": "Letters to Nowhere",
+    "cover": "covers/sample-cover-5.webp",
+    "file": "books/sample-book-5.txt"
+  },
+  {
+    "id": 6,
+    "version": 1,
+    "date": "2026-05-19",
+    "author": "Hana Fujimori",
+    "title": "Seven Short Tales",
+    "cover": "covers/sample-cover-6.webp",
+    "file": "books/sample-book-6.txt"
+  },
+  {
+    "id": 7,
+    "version": 1,
+    "date": "2026-06-07",
+    "author": "J. A. Whitlock",
+    "title": "Dust and Starlight",
+    "cover": "covers/sample-cover-7.webp",
+    "file": "books/sample-book-7.txt"
+  },
+  {
+    "id": 8,
+    "version": 1,
+    "date": "2026-06-24",
+    "author": "Lucia Marenco",
+    "title": "Poems for Rainy Days",
+    "cover": "covers/sample-cover-8.webp",
+    "file": "books/sample-book-8.txt"
+  },
+  {
+    "id": 9,
+    "version": 1,
+    "date": "2026-07-12",
+    "author": "Various Authors",
+    "title": "Unicode Garden",
+    "cover": "covers/sample-cover-9.webp",
+    "file": "books/sample-book-9.txt"
+  },
+  {
+    "id": 10,
+    "version": 1,
+    "date": "2026-08-01",
+    "author": "Test Suite",
+    "title": "The Very Long Book",
+    "cover": "covers/sample-cover-10.webp",
+    "file": "books/sample-book-10.txt"
+  }
+]
