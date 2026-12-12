@@ -3,90 +3,90 @@
     "id": 1,
     "version": 1,
     "date": "2026-03-03",
-    "author": "Mira Okafor",
-    "title": "The Lantern Keeper",
+    "author": "Jane Loudon",
+    "title": "The Mummy",
     "cover": "covers/sample-cover-1.webp",
-    "file": "books/sample-book-1.txt"
+    "file": "books/the-mummy.pdf"
   },
   {
     "id": 2,
     "version": 1,
     "date": "2026-03-18",
-    "author": "Elias Verne",
-    "title": "Notes from a Quiet Harbor",
+    "author": "Herbert Gorman",
+    "title": "The Place Called Dagon",
     "cover": "covers/sample-cover-2.webp",
-    "file": "books/sample-book-2.txt"
+    "file": "books/the-place-called-dagon.pdf"
   },
   {
     "id": 3,
     "version": 1,
     "date": "2026-04-02",
-    "author": "Priya Nandakumar",
-    "title": "A Field Guide to Small Wonders",
+    "author": "Anna Katharine Green",
+    "title": "Hand and Ring",
     "cover": "covers/sample-cover-3.webp",
-    "file": "books/sample-book-3.txt"
+    "file": "books/hand-and-ring.pdf"
   },
   {
     "id": 4,
     "version": 1,
     "date": "2026-04-21",
-    "author": "Tomas Reyes",
-    "title": "The Clockmaker's Daughter",
+    "author": "Dorothy Richardson",
+    "title": "Revolving Lights",
     "cover": "covers/sample-cover-4.webp",
-    "file": "books/sample-book-4.txt"
+    "file": "books/revolving-lights.pdf"
   },
   {
     "id": 5,
     "version": 1,
     "date": "2026-05-05",
-    "author": "Anonymous",
-    "title": "Letters to Nowhere",
+    "author": "Charlotte Yonge",
+    "title": "The Clever Woman of the Family",
     "cover": "covers/sample-cover-5.webp",
-    "file": "books/sample-book-5.txt"
+    "file": "books/the-clever-woman-of-the-family.pdf"
   },
   {
     "id": 6,
     "version": 1,
     "date": "2026-05-19",
-    "author": "Hana Fujimori",
-    "title": "Seven Short Tales",
+    "author": "Dorothy Richardson",
+    "title": "Deadlock",
     "cover": "covers/sample-cover-6.webp",
-    "file": "books/sample-book-6.txt"
+    "file": "books/deadlock.pdf"
   },
   {
     "id": 7,
     "version": 1,
     "date": "2026-06-07",
-    "author": "J. A. Whitlock",
-    "title": "Dust and Starlight",
+    "author": "Charles Dickens",
+    "title": "The Mystery of Edwin Drood",
     "cover": "covers/sample-cover-7.webp",
-    "file": "books/sample-book-7.txt"
+    "file": "books/the-mystery-of-erwin-drood.pdf"
   },
   {
     "id": 8,
     "version": 1,
     "date": "2026-06-24",
-    "author": "Lucia Marenco",
-    "title": "Poems for Rainy Days",
+    "author": "Edgar Saltus",
+    "title": "The Perfume of Eros",
     "cover": "covers/sample-cover-8.webp",
-    "file": "books/sample-book-8.txt"
+    "file": "books/the-perfume-of-eros.pdf"
   },
   {
     "id": 9,
     "version": 1,
     "date": "2026-07-12",
-    "author": "Various Authors",
-    "title": "Unicode Garden",
+    "author": "H.C Mcneile",
+    "title": "The Final Count",
     "cover": "covers/sample-cover-9.webp",
-    "file": "books/sample-book-9.txt"
+    "file": "books/the-final-count.pdf"
   },
   {
     "id": 10,
     "version": 1,
     "date": "2026-08-01",
-    "author": "Test Suite",
-    "title": "The Very Long Book",
+    "author": "Anton Chekhnov Ivanov",
+    "title": "Constance Garnett",
     "cover": "covers/sample-cover-10.webp",
-    "file": "books/sample-book-10.txt"
+    "file": "books/constance-garnett.pdf"
   }
 ]
