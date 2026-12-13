@@ -88,5 +88,14 @@
     "title": "Constance Garnett",
     "cover": "covers/sample-cover-10.webp",
     "file": "books/constance-garnett.pdf"
+  },
+  {
+    "id": 11,
+    "version": 1,
+    "date": "2026-12-13",
+    "author": "Henry Seton Merriman",
+    "title": "The Vultures",
+    "cover": "covers/sample-cover-11.webp",
+    "file": "books/the-vultures.pdf"
   }
 ]
